@@ -1,0 +1,15 @@
+[submodule "baselines/InforMARL"]
+	path = baselines/InforMARL
+	url = https://github.com/Qeneb/InforMARL.git
+[submodule "baselines/MAPPO"]
+	path = baselines/MAPPO
+	url = https://github.com/Qeneb/MAPPO.git
+[submodule "baselines/MACPO-MAPPO-L"]
+	path = baselines/MACPO-MAPPO-L
+	url = https://github.com/Qeneb/MACPO-MAPPO-L.git
+[submodule "baselines/maddpg"]
+	path = baselines/maddpg
+	url = https://github.com/Qeneb/maddpg.git
+[submodule "baselines/Multi-Agent-Transformer"]
+	path = baselines/Multi-Agent-Transformer
+	url = https://github.com/Qeneb/Multi-Agent-Transformer.git
