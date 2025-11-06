@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"mcp-papers": {
+			"url": "https://ieeemcp.nextscholar.site/sse",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}

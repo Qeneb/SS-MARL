@@ -1,0 +1,18 @@
+# Introduction
+
+Reinforcement learning (RL) techniques have experienced considerable advancement in recent years. However, the transition of these techniques from virtual environments to real-world physical applications still presents numerous challenges. Among these challenges, safety remains a critical concern, particularly in fields such as robotics [3], autonomous driving [15], multi-agent systems (MAS) [6], and even the fine-tuning of large language models [5].
+
+In the context of MAS, Multi-Agent Reinforcement Learning (MARL) demonstrates significant advantages in addressing complex cooperative tasks. During the execution of these tasks, agents must adhere to a variety of both local and global safety constraints. These safety constraints are designed to mitigate risks to the agents themselves as well as to other entities within the environment. Therefore, it is essential to study safe decision-making under these safe constraints within MARL frameworks.
+
+Most studies in the field of MAS based on MARL treat safety constraints as negative penalty in rewards [4, 25, 9]. However, because negative penalties can conflict with other positive rewards, neither the final policy nor the optimal policy inherently guarantees the satisfaction of safety constraints [3]. This can result in numerous states that violate safety constraints, which are unacceptable in real-world applications.
+
+To address these challenges and inspired by safe RL algorithms on single agent [19, 1, 20], some researchers developed a series of safe MARL algorithms [13, 6]. Among these algorithms, safety constraints are modeled as cost constraints, rather than negative penalty in rewards. These algorithms are designed to maintain safety throughout both the training and testing phases by taking cost constraints into account in policy optimization.
+
+Despite advancements in safe MARL algorithms that enhance safety, the challenge of exponential state space growth in MAS remains significant as the number of agents scales up. To tackle the exponential explosion problem, research on scalability in MARL aims to develop effective algorithms that can transfer from small-scale training scenarios to large-scale testing scenarios. Some researchers [16, 7] have utilized the Centralized Training Decentralized Execution (CTDE) framework to achieve scalability in the setting of local observation. However, the issue with these methods lies in how better to utilize the local observations and communications of agents to achieve task objectives, including both optimality and safety objectives, especially when transferred to large-scale tasks.
+
+To deal with the aforementioned issues, this paper proposes a novel framework called Scalable Safe Multi-Agent Reinforcement Learning (SS-MARL). SS-MARL has the following features:
+1. It utilizes graph neural networks (GNNs) to achieve implicit communication between agents, while enhancing sampling efficiency during the training phase.
+2. It employs constrained joint policy optimization, which can handle multiple constraints to ensure safety during both the training and testing phases.
+3. It is capable of zero-shot transferring models trained on small-scale tasks to large-scale tasks while maintaining high safety level.
+
+We evaluated SS-MARL in Multi-agent Particle Environment (MPE) [14]. Meanwhile, we improved MPE to Safe MPE for safe MARL algorithms. Whether in the training or testing phases, the experimental results of SS-MARL demonstrate superior performance compared to other latest algorithms. Due to page limitations, experiments on more cooperative tasks and the hardware implementation are shown in the appendix.
